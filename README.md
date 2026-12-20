@@ -1,6 +1,12 @@
 # Progress College · Электронный журнал
 
-[Открыть журнал](https://adikou09.github.io/journalPC/) · [Кабинет ученика](https://adikou09.github.io/journalPC/#student) · [Кабинет учителя](https://adikou09.github.io/journalPC/#teacher)
+[Войти в электронный журнал Progress College](https://progress-journal-pc.pages.dev/) · [Student and teacher login](https://progress-journal-pc.pages.dev/en/)
+
+Студенты, старосты и преподаватели Прогресс Колледж входят по личному коду. В кабинете доступны расписание, посещаемость, оценки и домашние задания.
+
+## Демоверсия на GitHub Pages
+
+[Кабинет ученика](https://adikou09.github.io/journalPC/#student) · [Кабинет учителя](https://adikou09.github.io/journalPC/#teacher)
 
 Демонстрация расписания и посещаемости для М-101-1, М-101-2 и ПО-102. В приложении есть обзор недели, отчёты, календарь и поиск по истории.
 
